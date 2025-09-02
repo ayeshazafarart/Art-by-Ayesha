@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Commissions - Art by AZ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Commissions</h1>
+    <nav>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="commission-form">
+      <h2>Request a Commission</h2>
+      <form name="commission" method="POST" data-netlify="true" action="thank-you.html">
+        <label>Your Name: <input type="text" name="name" required></label>
+        <label>Your Email: <input type="email" name="email" required></label>
+        <label>Message: <textarea name="message" required></textarea></label>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
